@@ -1,0 +1,6 @@
+1 ) B
+2 ) D
+3) B 
+4) C 
+5) O for funciona de maneira em que ao criar uma variável I para verificar cada posição do array através de sua largura, acontece uma soma de cada posição e seu conteúdo dentro dele, por exemplo na posição 0, e na posição 1 vão ser somados os números: 10 e 20, resultando no número 30. e ao somar todas as posições o código pega o componente que possui o ID: resultado, e mostra o conteúdo da soma com : "A soma é:" + soma, sendo a variável soma a soma dos valores. 
+6) B
